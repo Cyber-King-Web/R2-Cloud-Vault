@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+
+# Local admin password & session config
+data/*
+!data/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
